@@ -2,6 +2,14 @@
 
 A project created to some hadoop example practice. 
 
+#### 项目准备
+```sh
+git clone https://github.com/wowtous/hadoop-practice.git
+cd hadoop-practice
+```
+
+---
+
 ## HDFS 实验
 
 #### 读取local2hdfs第101-120字节的内容写入HDFS成为一个新文件
@@ -78,6 +86,7 @@ cat test2.txt
 ## MapReduce 实验
 
 ### 气象数据实验
+---
 
 #### 数据准备
 ```sh
@@ -144,6 +153,7 @@ hadoop fs -cat /data/output1/part-r-00000
 ```
 
 ### 员工数据统计实验
+---
 
 #### 测试数据准备
 ```sh
@@ -177,7 +187,8 @@ hadoop fs -copyFromLocal data/emp /data/input
 hadoop fs -ls /data/input
 ```
 
-#### 编译并打包代码
+#### 员工数据统计
++ 编译并打包代码
 ```sh
 javac -cp $($HADOOP_HOME/bin/hadoop classpath) \
     -encoding UTF8 \
